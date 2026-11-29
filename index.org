@@ -22,15 +22,18 @@ fingers my kernel patch is merged!
 * faq
 
 ** emacs or vim
-two words: org mode
+emacs
+
+** wayland or x11
+wayland
+
+** best desktop
+sway
 
 ** best filesystem
 btrfs
 
-** best distro for beginners
-fedora kde
-
-** best distro overall
+** best distro
 gentoo
 
 ** tabs or spaces
