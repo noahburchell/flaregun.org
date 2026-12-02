@@ -26,6 +26,7 @@ MAKEOPTS="-j12 -l12"
 LC_MESSAGES=C.UTF-8
 VIDEO_CARDS="amdgpu radeonsi"
 L10N="en"
+BUST_SIZE="large"
 ACCEPT_LICENSE="-* @FREE"
 
 EMERGE_DEFAULT_OPTS="--autounmask --ask --verbose --keep-going --backtrack=100 --verbose-conflicts --with-bdeps=y"

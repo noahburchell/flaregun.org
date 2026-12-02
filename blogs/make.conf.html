@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-11-27 Fri 18:01 -->
+<!-- 2026-12-02 Wed 16:39 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>make.conf</title>
@@ -18,7 +18,7 @@
  <a accesskey="H" href="../index.html"> HOME </a>
 </div><div id="content" class="content">
 <h1 class="title">make.conf</h1>
-<pre class="example" id="orge1c7c8a">
+<pre class="example" id="orgf72a33a">
 COMMON_FLAGS="-march=native -O2 -pipe -flto=auto -fno-plt -fno-semantic-interposition -fisolate-erroneous-paths-attribute -fdevirtualize-at-ltrans"
 
 CFLAGS="${COMMON_FLAGS}"
@@ -40,6 +40,7 @@ MAKEOPTS="-j12 -l12"
 LC_MESSAGES=C.UTF-8
 VIDEO_CARDS="amdgpu radeonsi"
 L10N="en"
+BUST_SIZE="large"
 ACCEPT_LICENSE="-* @FREE"
 
 EMERGE_DEFAULT_OPTS="--autounmask --ask --verbose --keep-going --backtrack=100 --verbose-conflicts --with-bdeps=y"
